@@ -33,7 +33,12 @@ function ProjectCard({ project }: { project: any }) {
         </div>
         <div className="flex gap-2">
           {project.github && (
-            <a href={project.github} target="_blank" rel="noreferrer" aria-label={`Open ${project.title} GitHub repository`} className="p-2 rounded-lg bg-secondary text-muted-foreground hover:text-foreground hover:bg-accent/10 transition-colors">
+            <a href={project.github} target="_blank" rel="noreferrer" aria-label={`Open ${project.title} primary GitHub repository`} className="p-2 rounded-lg bg-secondary text-muted-foreground hover:text-foreground hover:bg-accent/10 transition-colors">
+              <Github className="w-5 h-5" />
+            </a>
+          )}
+          {project.secondaryGithub && (
+            <a href={project.secondaryGithub} target="_blank" rel="noreferrer" aria-label={`Open ${project.title} related GitHub repository`} title="Related parser repository" className="p-2 rounded-lg bg-secondary text-muted-foreground hover:text-foreground hover:bg-accent/10 transition-colors">
               <Github className="w-5 h-5" />
             </a>
           )}
