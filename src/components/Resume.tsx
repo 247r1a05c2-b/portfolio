@@ -179,7 +179,7 @@ export function Resume() {
 
           {/* Highlights */}
           <div className="flex flex-wrap justify-center gap-3">
-            {['AI / ML Projects', 'Java & Python', '3 Internships', 'CGPA 8.46'].map((tag) => (
+            {['AI / ML Projects', 'Java & Python', 'CGPA 8.46'].map((tag) => (
               <span key={tag} className="px-4 py-1.5 bg-secondary border border-border rounded-full text-sm font-medium">
                 {tag}
               </span>
