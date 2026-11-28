@@ -10,7 +10,7 @@ export const PORTFOLIO_DATA = {
     github: "https://github.com/247r1a05c2-b",
     githubUsername: "247r1a05c2-b",
     leetcodeUsername: "HUSSAIN_SHAIKIRFAN15",
-    cgpa: "8.45/10",
+    cgpa: "8.46/10",
     college: "CMR Technical Campus, Hyderabad",
     degree: "B.Tech CSE",
     duration: "2024–2028",
@@ -18,12 +18,12 @@ export const PORTFOLIO_DATA = {
   },
 
   summary:
-    "Computer Science Engineering undergraduate (CGPA 8.45/10) building practical AI/ML, GenAI/RAG, multi-agent systems, and software applications with Java and Python. Built TraceGaurd, a multi-agent AI incident diagnosis platform, during a 36-hour hackathon, with LangGraph, RAG, LLM reasoning, guardrails, human approval, remediation and verification. Also developed NexaRAG, a Retrieval-Augmented Generation knowledge assistant that demonstrates document retrieval, grounded LLM generation, and external information retrieval.",
+    "Computer Science Engineering undergraduate (CGPA 8.46/10) building practical AI/ML, GenAI/RAG, multi-agent systems, and software applications with Java and Python. Built TraceGaurd, a multi-agent AI incident diagnosis platform, during a 36-hour hackathon, with LangGraph, RAG, LLM reasoning, guardrails, human approval, remediation and verification. Also developed NexaRAG, a Retrieval-Augmented Generation knowledge assistant that demonstrates document retrieval, grounded LLM generation, and external information retrieval.",
 
   skills: [
     { category: "Programming", items: [{ name: "Java", proficiency: 80 }, { name: "Python", proficiency: 75 }, { name: "SQL", proficiency: 70 }, { name: "C", proficiency: 65 }] },
     { category: "AI / ML", items: [{ name: "Machine Learning", proficiency: 70 }, { name: "Generative AI", proficiency: 65 }, { name: "RAG", proficiency: 70 }, { name: "LLMs", proficiency: 65 }, { name: "LangGraph", proficiency: 60 }, { name: "NLP", proficiency: 60 }, { name: "Computer Vision", proficiency: 65 }, { name: "Scikit-learn", proficiency: 65 }, { name: "TensorFlow", proficiency: 55 }, { name: "OpenCV", proficiency: 62 }] },
-    { category: "Development", items: [{ name: "React", proficiency: 50 }, { name: "HTML", proficiency: 80 }, { name: "CSS", proficiency: 80 }, { name: "Tailwind CSS", proficiency: 55 }, { name: "Streamlit", proficiency: 70 }, { name: "Flask", proficiency: 50 }] },
+    { category: "Development", items: [{ name: "React (learning)", proficiency: 25 }, { name: "HTML", proficiency: 80 }, { name: "CSS", proficiency: 80 }, { name: "Tailwind CSS", proficiency: 55 }, { name: "Streamlit", proficiency: 70 }, { name: "Flask", proficiency: 50 }] },
     { category: "Tools & Data", items: [{ name: "Git", proficiency: 70 }, { name: "GitHub", proficiency: 72 }, { name: "MySQL", proficiency: 65 }, { name: "Pandas", proficiency: 70 }, { name: "NumPy", proficiency: 68 }, { name: "VS Code", proficiency: 85 }, { name: "Jupyter Notebook", proficiency: 68 }, { name: "Anaconda", proficiency: 75 }, { name: "IntelliJ IDEA", proficiency: 65 }] },
   ],
 
@@ -31,7 +31,8 @@ export const PORTFOLIO_DATA = {
     {
       id: "tracegaurd",
       title: "TraceGaurd — Multi-Agent AI Incident Commander",
-      description: "Built during a 36-hour hackathon. An AI-powered incident diagnosis and remediation platform that monitors client systems, correlates signals, uses RAG and LLM reasoning to identify probable root causes and diagnosis steps, and routes remediation through a Guardrail Agent with mandatory human approval, verification and audit trails.",
+      featured: true,
+      description: "Built during a 36-hour hackathon. A multi-agent incident-response platform with client health monitoring, event correlation, LangGraph investigation, runbook/history retrieval, optional Gemini reasoning, engineer approval and audit records. Remediation is an allow-listed simulation, not execution against production infrastructure.",
       tech: ["Python", "LangGraph", "RAG", "LLM", "Gemini", "FastAPI", "SQLAlchemy", "Vercel"],
       category: "GenAI / RAG",
       github: "https://github.com/247r1a05c2-b/TraceGaurd",
@@ -39,8 +40,9 @@ export const PORTFOLIO_DATA = {
     },
     {
       id: "nexarag",
-      title: "NexaRAG — Adaptive RAG + LLM Knowledge Assistant",
-      description: "A Retrieval-Augmented Generation platform that ingests user knowledge, chunks and retrieves relevant evidence, passes grounded context to an LLM, and displays retrieved evidence before the generated answer. When local data is unavailable, it uses grounded external retrieval and presents available sources.",
+      title: "NexaRAG — Semantic RAG Knowledge Platform",
+      featured: true,
+      description: "A document-grounded knowledge platform with PDF, DOCX, PPTX, TXT and image ingestion, OCR fallback, overlapping chunks with source metadata, Sentence Transformer embeddings, persistent ChromaDB storage, semantic and lexical ranking, Gemini-grounded answers and source references. Its separate FastAPI incident API persists records in SQLite.",
       tech: ["Python", "RAG", "LLM", "Gemini", "ChromaDB", "Embeddings", "Streamlit"],
       category: "GenAI / RAG",
       github: "https://github.com/247r1a05c2-b/NexaRAG",
@@ -48,8 +50,8 @@ export const PORTFOLIO_DATA = {
     },
     {
       id: "ai-disease",
-      title: "AI Multi-Domain Disease Prediction",
-      description: "Prototype for plant, human-skin, and animal image classification with a Streamlit interface and analytics. It requires correctly trained and validated models for meaningful predictions; demo mode is explicitly non-diagnostic and must not be used for health decisions.",
+      title: "BioVision AI — Multi-Domain Image Classification",
+      description: "Local Streamlit prototype for plant, human-skin and animal image classification. The repository includes synthetic placeholder data for setup; meaningful predictions require training and validating models on suitable real datasets. Demo mode is explicitly non-diagnostic and must not be used for health decisions.",
       tech: ["Python", "TensorFlow", "Keras", "Computer Vision", "Streamlit"],
       category: "ML / AI",
       github: "https://github.com/247r1a05c2-b/AI-Multi-Domain-Disease-Prediction",
@@ -65,6 +67,25 @@ export const PORTFOLIO_DATA = {
       demo: "https://resume-screening-1st.streamlit.app",
     },
     {
+      id: "loan-xai",
+      title: "Future of Loan Approval with Explainable AI",
+      featured: true,
+      description: "Tkinter-based loan decision support prototype using a Random Forest workflow, data preprocessing, approval/rejection prediction and SHAP explanations. Validate dataset provenance and model metrics before presenting performance claims.",
+      tech: ["Python", "Random Forest", "Scikit-learn", "SHAP", "Pandas", "Tkinter"],
+      category: "ML / AI",
+      github: "https://github.com/247r1a05c2-b/Future-of-Loan-Approval-With-Explainable-AI",
+      demo: null,
+    },
+    {
+      id: "ai-interviewer",
+      title: "AI Interviewer System",
+      description: "Desktop interview-practice prototype combining topic-based technical questions, TF-IDF and cosine-similarity answer feedback, a coding exercise and webcam-based face-presence monitoring.",
+      tech: ["Python", "NLP", "TF-IDF", "Scikit-learn", "OpenCV", "MediaPipe", "CustomTkinter"],
+      category: "ML / AI",
+      github: "https://github.com/247r1a05c2-b/AI-Interviewer-System",
+      demo: null,
+    },
+    {
       id: "face-attendance",
       title: "Face Recognition Attendance System",
       description: "Automated attendance management using real-time face recognition and OpenCV for automated identification and attendance tracking.",
@@ -75,14 +96,21 @@ export const PORTFOLIO_DATA = {
     },
   ],
 
-  otherProjects: [],
+  otherProjects: [
+    { name: "Smart Attendance Management System", description: "Node.js and Express attendance app with role-based dashboards, attendance analytics, CSV export and a DevOps CI/CD demonstration. The lab version uses in-memory data, so records reset when the service restarts.", url: "https://github.com/247r1a05c2-b/smart-attendance-devops", demo: "https://smart-attendance-qrhf.onrender.com" },
+    { name: "DevOpsFlow", description: "Spring Boot CI/CD and deployment-status dashboard with Maven tests, GitHub Actions, Docker build flow and Jenkins lab support.", url: "https://github.com/247r1a05c2-b/DevOpsFlow" },
+    { name: "Faculty Subject Allocation & Timetable System", description: "Flask and MySQL application for faculty/subject allocation and timetable generation with OR-Tools.", url: "https://github.com/247r1a05c2-b/faculty-period-allocation-system" },
+    { name: "House Price Prediction", description: "Flask web application demonstrating a linear-regression workflow, evaluation metrics and visualizations using a synthetic dataset.", url: "https://github.com/247r1a05c2-b/House-Price-Predict" },
+    { name: "Student Performance Prediction", description: "Multiple linear regression exercise for estimating student grades from study hours, attendance and previous performance features.", url: "https://github.com/247r1a05c2-b/Student-Performance-Prediction" },
+    { name: "Python Multi-User Chat Application", description: "Tkinter desktop chat application using TCP/UDP sockets, threading and automatic server discovery on a local network.", url: "https://github.com/247r1a05c2-b/chat-application-using-python" },
+  ],
   internships: [
     { id: "csi", company: "CSI Hyderabad", role: "Virtual Intern", domain: "ML & Deep Learning", duration: "June – July 2026", type: "Virtual", description: "Worked on machine learning and deep learning projects, gaining hands-on experience with model training, evaluation, and deployment techniques." },
     { id: "apexsolutions", company: "ApexSolutions", role: "Virtual Intern", domain: "Web Development", duration: "June – July 2026", type: "Virtual", description: "Developed and maintained web application features using modern web technologies." },
     { id: "kodbud", company: "KodBud", role: "Virtual Intern", domain: "Machine Learning", duration: "June – July 2026", type: "Virtual", description: "Applied ML techniques to real-world datasets, working on preprocessing, feature engineering, and predictive modeling." },
   ],
   education: [
-    { id: "btech", degree: "B.Tech — Computer Science Engineering", institution: "CMR Technical Campus, Hyderabad", duration: "2024 – 2028", score: "CGPA: 8.45 / 10", description: "Specialising in AI/ML, Data Structures & Algorithms, DBMS, and Full-Stack Development." },
+    { id: "btech", degree: "B.Tech — Computer Science Engineering", institution: "CMR Technical Campus, Hyderabad", duration: "2024 – 2028", score: "CGPA: 8.46 / 10", description: "Specialising in AI/ML, Data Structures & Algorithms, DBMS, and Full-Stack Development." },
     { id: "intermediate", degree: "Intermediate (MPC) — Class XII", institution: "Telangana State Board", duration: "2022 – 2024", score: "92%", description: "Mathematics, Physics, Chemistry." },
     { id: "tenth", degree: "Secondary School — Class X", institution: "Telangana State Board", duration: "2021 – 2022", score: "CGPA: 9.7 / 10", description: "Strong foundation in Mathematics and Sciences." },
   ],
@@ -95,7 +123,7 @@ export const PORTFOLIO_DATA = {
   achievements: [
     { id: "tracegaurd-hackathon", title: "Built TraceGaurd in a 36-Hour Hackathon", description: "Designed and implemented a multi-agent AI incident diagnosis platform with LangGraph, RAG, LLM reasoning, guardrails, human approval, remediation and verification under a 36-hour hackathon constraint.", icon: "⚡" },
     { id: "nexarag", title: "Built a RAG + LLM Knowledge Assistant", description: "Developed NexaRAG to demonstrate retrieval, evidence grounding, LLM generation, and external information retrieval in a practical AI application.", icon: "🧠" },
-    { id: "cgpa", title: "Academic Excellence — 8.45 CGPA", description: "Maintaining a strong CGPA of 8.45/10 at CMR Technical Campus while pursuing hands-on development work.", icon: "🎓" },
+    { id: "cgpa", title: "Academic Excellence — 8.45 CGPA", description: "Maintaining a strong CGPA of 8.46/10 at CMR Technical Campus while pursuing hands-on development work.", icon: "🎓" },
     { id: "internships", title: "3 Virtual Internships", description: "Completed virtual internships across ML, Deep Learning, and Web Development.", icon: "💼" },
   ],
   hobbies: ["Competitive Programming", "Open Source Contribution", "Machine Learning Research", "Problem Solving"],
