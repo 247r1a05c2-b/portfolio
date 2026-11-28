@@ -46,7 +46,7 @@ export const PORTFOLIO_DATA = {
       tech: ["Python", "RAG", "LLM", "Gemini", "ChromaDB", "Embeddings", "Streamlit"],
       category: "GenAI / RAG",
       github: "https://github.com/247r1a05c2-b/NexaRAG",
-      demo: null,
+      demo: "https://nexarag12345678.streamlit.app",
     },
     {
       id: "resume-intelligence",
