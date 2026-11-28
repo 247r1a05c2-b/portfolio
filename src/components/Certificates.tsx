@@ -1,17 +1,19 @@
 import { useState } from 'react';
-import { Award } from 'lucide-react';
+import { Award, ChevronDown, ChevronUp } from 'lucide-react';
 import { AnimatedSection } from './AnimatedSection';
 import { PORTFOLIO_DATA } from '@/data/portfolio-data';
 import { motion, AnimatePresence } from 'framer-motion';
 
 export function Certificates() {
   const [filter, setFilter] = useState('All');
+  const [expanded, setExpanded] = useState(false);
   
   const categories = ['All', ...Array.from(new Set(PORTFOLIO_DATA.certifications.map(c => c.category)))];
   
   const filteredCerts = filter === 'All' 
     ? PORTFOLIO_DATA.certifications 
     : PORTFOLIO_DATA.certifications.filter(c => c.category === filter);
+  const visibleCerts = expanded ? filteredCerts : filteredCerts.slice(0, 6);
 
   return (
     <AnimatedSection id="certificates" className="py-24 bg-secondary-bg/50">
@@ -38,10 +40,14 @@ export function Certificates() {
           ))}
         </div>
 
+        <div className="text-center mb-6">
+          <p className="text-sm text-muted-foreground">{PORTFOLIO_DATA.certifications.length} certifications across {categories.length - 1} categories</p>
+        </div>
+
         {/* Grid */}
         <motion.div layout className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           <AnimatePresence>
-            {filteredCerts.map((cert) => (
+            {visibleCerts.map((cert) => (
               <motion.div
                 layout
                 initial={{ opacity: 0, scale: 0.9 }}
@@ -64,6 +70,20 @@ export function Certificates() {
             ))}
           </AnimatePresence>
         </motion.div>
+
+        {filteredCerts.length > 6 && (
+          <div className="mt-10 text-center">
+            <button
+              type="button"
+              onClick={() => setExpanded(value => !value)}
+              aria-expanded={expanded}
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-border bg-card text-sm font-semibold hover:border-accent/50 hover:text-accent transition-colors"
+            >
+              {expanded ? 'Show less' : `Show all ${filteredCerts.length} certifications`}
+              {expanded ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
+            </button>
+          </div>
+        )}
       </div>
     </AnimatedSection>
   );
