@@ -19,11 +19,13 @@ function ProjectCard({ project }: { project: any }) {
       transition={{ duration: 0.4 }}
       className="group relative flex flex-col bg-card rounded-3xl p-6 border border-border hover:border-accent/60 hover:shadow-xl hover:shadow-accent/10 transition-all"
     >
-      <div className="absolute -top-3 left-5">
-        <span className="inline-flex items-center gap-1 px-3 py-1 bg-accent text-white text-xs font-bold rounded-full shadow-lg shadow-accent/30">
-          <Star className="w-3 h-3 fill-white" /> Major Project
-        </span>
-      </div>
+      {project.featured && (
+        <div className="absolute -top-3 left-5">
+          <span className="inline-flex items-center gap-1 px-3 py-1 bg-accent text-white text-xs font-bold rounded-full shadow-lg shadow-accent/30">
+            <Star className="w-3 h-3 fill-white" /> Featured Project
+          </span>
+        </div>
+      )}
 
       <div className="flex items-start justify-between gap-4 mt-2 mb-5">
         <div className="w-11 h-11 rounded-2xl bg-accent/10 text-accent flex items-center justify-center">
