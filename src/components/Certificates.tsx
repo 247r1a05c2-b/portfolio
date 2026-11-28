@@ -57,7 +57,9 @@ export function Certificates() {
                 
                 <h3 className="font-bold text-lg mb-2 leading-tight">{cert.name}</h3>
                 <p className="text-muted-foreground text-sm font-medium mb-1">{cert.issuer}</p>
-                <p className="text-xs text-muted-foreground mb-4">Issued: {cert.year}</p>
+                <p className="text-xs text-muted-foreground mb-2">Issued: {cert.year}</p>
+                {cert.credentialId && <p className="text-[11px] text-muted-foreground mb-3 break-all">Credential ID: {cert.credentialId}</p>}
+                {cert.credentialUrl && <a href={cert.credentialUrl} target="_blank" rel="noreferrer" className="mt-auto inline-flex items-center justify-center gap-1 text-sm font-semibold text-accent hover:underline">Verify credential <span aria-hidden="true">↗</span></a>}
               </motion.div>
             ))}
           </AnimatePresence>
