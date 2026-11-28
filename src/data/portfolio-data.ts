@@ -113,7 +113,6 @@ export const PORTFOLIO_DATA = {
     { id: "hackerrank-sql-intermediate", name: "SQL (Intermediate)", issuer: "HackerRank", year: "Jun 2026", credentialId: "04DD5232E5A0", credentialUrl: "https://www.hackerrank.com/certificates/04dd5232e5a0", category: "Databases" },
     { id: "hackerrank-java-basic", name: "Java (Basic)", issuer: "HackerRank", year: "Jan 2026", credentialId: "869F9C414DBA", credentialUrl: "https://www.hackerrank.com/certificates/869f9c414dba", category: "Programming" },
     { id: "oracle-java", name: "Oracle Java Foundations Badge", issuer: "Oracle", year: "2024", category: "Programming" },
-    { id: "hackerrank-java-basic-legacy", name: "Java (Basic)", issuer: "HackerRank", year: "2024", category: "Programming" },
     { id: "sololearn-java", name: "Java (Basic and Intermediate)", issuer: "SoloLearn", year: "2024", category: "Programming" },
     { id: "sololearn-python", name: "Python for Beginners", issuer: "SoloLearn", year: "2024", category: "Programming" },
   ],
