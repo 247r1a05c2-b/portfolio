@@ -5,10 +5,10 @@ import { motion } from 'framer-motion';
 const stages = [
   { icon: FileText, title: 'Ingest', text: 'PDF, DOCX and TXT knowledge sources' },
   { icon: Layers3, title: 'Process', text: 'Extract, chunk and prepare document content' },
-  { icon: Sparkles, title: 'Embed', text: 'Create semantic representations for retrieval' },
-  { icon: Database, title: 'Store', text: 'Index knowledge with ChromaDB' },
-  { icon: Search, title: 'Retrieve', text: 'Use hybrid retrieval to find relevant context' },
-  { icon: MessageSquareText, title: 'Generate', text: 'Produce grounded answers with Gemini and source traceability' },
+  { icon: Sparkles, title: 'Embed', text: 'Generate Sentence Transformer embeddings' },
+  { icon: Database, title: 'Store', text: 'Persist vectors and metadata in ChromaDB' },
+  { icon: Search, title: 'Retrieve', text: 'Rank semantic similarity with lexical evidence' },
+  { icon: MessageSquareText, title: 'Generate', text: 'Generate grounded answers with Gemini and source references' },
 ];
 
 export function NexaRAGDeepDive() {
@@ -22,7 +22,7 @@ export function NexaRAGDeepDive() {
           </h2>
           <div className="w-20 h-1 bg-accent mx-auto rounded-full" />
           <p className="mt-5 text-muted-foreground max-w-2xl mx-auto">
-            An end-to-end Retrieval-Augmented Generation system designed to turn personal documents into a searchable, grounded knowledge assistant.
+            A document-grounded knowledge platform with semantic retrieval, source-aware answers and a separate incident API.
           </p>
         </div>
 
@@ -34,10 +34,10 @@ export function NexaRAGDeepDive() {
               </div>
               <h3 className="text-2xl font-bold mb-4">From documents to grounded answers</h3>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                NexaRAG combines document ingestion, embeddings, vector storage, retrieval and Gemini-based generation into one workflow. The goal is not just to generate an answer, but to ground the response in the user's own knowledge base and preserve source traceability.
+                NexaRAG ingests PDF, DOCX, PPTX, TXT and image files, with OCR fallback for scanned content. It chunks extracted text with source metadata, embeds it with Sentence Transformers, stores vectors in ChromaDB, ranks relevant passages using semantic and lexical signals, and uses Gemini to produce answers with source references. A separate FastAPI incident API stores incident records in SQLite.
               </p>
               <div className="flex flex-wrap gap-2">
-                {['Python', 'RAG', 'Gemini', 'ChromaDB', 'Embeddings', 'Hybrid Retrieval', 'Streamlit'].map((item) => (
+                {['Python', 'RAG', 'Gemini', 'ChromaDB', 'Sentence Transformers', 'Semantic Retrieval', 'Streamlit', 'FastAPI', 'SQLite'].map((item) => (
                   <span key={item} className="px-3 py-1.5 rounded-full bg-secondary text-secondary-foreground text-xs font-semibold">{item}</span>
                 ))}
               </div>
